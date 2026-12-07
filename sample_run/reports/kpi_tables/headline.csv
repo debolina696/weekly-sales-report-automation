@@ -1,0 +1,10 @@
+metric,this_week,last_week,change,change_unit
+Net revenue,21518.24,26124.53,-17.63,%
+Profit,7843.12,9883.26,-20.64,%
+Profit margin %,36.45,37.83,-1.38,pp
+Orders,73.0,72.0,1.39,%
+Units sold,167.0,254.0,-34.25,%
+Avg order value,294.77,362.84,-18.76,%
+Return rate %,5.19,10.0,-4.81,pp
+Cancellation rate %,7.87,1.2,6.67,pp
+Target attainment %,90.03,113.09,-23.06,pp

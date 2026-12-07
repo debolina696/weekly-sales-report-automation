@@ -1,0 +1,6 @@
+region,target,revenue,profit,orders,variance,attainment_pct,status,margin_pct
+North,6300.0,8036.35,2846.15,16,1736.35,127.56,Met,35.42
+Central,3700.0,3379.06,1308.11,12,-320.94,91.33,Missed,38.71
+East,5700.0,4328.7,1626.57,21,-1371.3,75.94,Missed,37.58
+South,3800.0,2860.14,1008.0,12,-939.86,75.27,Missed,35.24
+West,4400.0,2913.99,1054.29,12,-1486.01,66.23,Missed,36.18

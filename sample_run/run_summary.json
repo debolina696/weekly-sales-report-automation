@@ -1,0 +1,19 @@
+{
+  "report_file": "2026-12-07_weekly_sales_report.xlsx",
+  "report_week": "2026-11-23 to 2026-11-29",
+  "charts": [
+    "01_weekly_revenue_vs_target.png",
+    "02_region_vs_target.png",
+    "03_top_products.png",
+    "04_monthly_revenue_profit.png",
+    "05_attainment_heatmap.png"
+  ],
+  "run_created": "2026-12-07T09:46:22",
+  "raw_archive": "2026-12-07_0946_project1_raw_data_v2.zip",
+  "clean_rows": 8958,
+  "rejected_rows": 42,
+  "date_range": [
+    "2025-01-01",
+    "2026-11-29"
+  ]
+}

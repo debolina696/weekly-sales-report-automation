@@ -1,0 +1,16 @@
+check,rows_affected,action
+Raw orders loaded,9180,Starting row count
+Exact duplicate rows,180,Removed (kept first)
+Repeated order_id with different values,0,Removed (kept first)
+Order dates in non-ISO format,1837,Converted to YYYY-MM-DD
+Missing ship_date,363,Left blank (not shipped / unknown)
+Region text inconsistent (case / spaces),563,Standardised to Title Case
+Region missing / invalid,261,Filled from sales_rep lookup
+Order status spelled inconsistently,255,Standardised (e.g. 'COMPLETE' -> 'Completed')
+Discount stored as fraction (0.10 instead of 10),100,Multiplied by 100
+Negative quantity,84,Converted to positive (assumed sign error)
+Rejected: quantity outlier (> 100),42,Moved to rejected_rows.csv
+Missing unit_price,183,Filled with product list_price
+Missing customer_id,109,Set to 'UNKNOWN'
+ship_date earlier than order_date,0,Flagged only (kept)
+Clean orders produced,8958,Final row count
